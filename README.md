@@ -19,7 +19,7 @@ Modelo de clasificación que identifica, al terminar el primer semestre, a los e
 
 ## Documento teórico
 
-La justificación (porqué y para qué), el marco teórico y la metodología están en: Abandono escolar.md
+La justificación (porqué y para qué), el marco teórico y la metodología están en [docs/documento_teorico.md](docs/documento_teorico.md).
 
 ## Estructura del repositorio
 
@@ -27,15 +27,18 @@ La justificación (porqué y para qué), el marco teórico y la metodología est
 abandono-escolar/
 ├── README.md
 ├── requirements.txt
-│   └── data.csv              
-│   └── Abandono escolar.md
+├── data/
+│   └── data.csv              # se descarga automáticamente (ver abajo)
+├── docs/
+│   └── documento_teorico.pdf
 ├── resultados/               # se genera al ejecutar
 │   ├── distribucion.png
 │   ├── confusion.png
 │   ├── roc.png
 │   ├── importancia.png
 │   └── metricas.csv
-└── abandono.py
+└── src/
+    └── abandono.py
 ```
 
 ## Requisitos
