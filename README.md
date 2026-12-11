@@ -19,7 +19,7 @@ Modelo de clasificación que identifica, al terminar el primer semestre, a los e
 
 ## Documento teórico
 
-La justificación (porqué y para qué), el marco teórico y la metodología están en [`docs/documento_teorico.pdf`](docs/documento_teorico.pdf).
+La justificación (porqué y para qué), el marco teórico y la metodología están en [``](docs/documento_teorico.pdf).
 
 ## Estructura del repositorio
 
